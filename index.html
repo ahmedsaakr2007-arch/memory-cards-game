@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <base href="/memory-cards-game/">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="لعبة ذاكرة تفاعلية: اقلب البطاقات، طابق الأزواج، واجمع أعلى نقاط قبل انتهاء الوقت.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#232A6B">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="لعبة الذاكرة">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="manifest" href="manifest.json">
+  <title>لعبة الذاكرة</title>
+  <style>
+    html, body { height: 100%; margin: 0; background: #F5F6FB; }
+    #boot { position: fixed; inset: 0; display: grid; place-items: center; z-index: 0; font-family: system-ui, sans-serif; }
+    #boot .ring { width: 34px; height: 34px; border-radius: 50%; border: 3px solid #DDE1F0; border-top-color: #3F51E0; animation: spin 0.9s linear infinite; }
+    #boot .name { margin-top: 14px; color: #232A6B; font-weight: 700; font-size: 15px; text-align: center; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div id="boot"><div><div class="ring"></div><div class="name">لعبة الذاكرة</div></div></div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
